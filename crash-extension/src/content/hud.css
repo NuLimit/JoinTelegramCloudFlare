@@ -1,0 +1,65 @@
+/* Enfejar Crash Bot v3 — Tactical Display-Only Estimator HUD
+   Read-only overlay: shows estimated next crash value. Never modifies game inputs. */
+
+#enfejarbot-estimator-hud {
+  position: fixed;
+  top: 10px;
+  right: 14px;
+  z-index: 2147483647;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px 14px;
+  background: rgba(0, 0, 0, 0.82);
+  color: #fff;
+  font: 13px/1.5 "Segoe UI", Tahoma, sans-serif;
+  direction: rtl;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.55);
+  opacity: 0.95;
+  backdrop-filter: blur(6px);
+  max-width: 280px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+#enfejarbot-estimator-hud .eb-estimator-badge {
+  font-weight: 700;
+  font-size: 15px;
+  text-align: center;
+}
+
+#enfejarbot-estimator-hud .next-badge {
+  color: #fbbf24;
+}
+
+#enfejarbot-estimator-hud .safe-badge {
+  color: #4ade80;
+}
+
+#enfejarbot-estimator-hud .rounds-badge {
+  color: #93c5fd;
+  font-size: 12px;
+}
+
+#enfejarbot-estimator-hud .eb-estimator-disclaimer {
+  color: #fca5a5;
+  font-size: 11px;
+  text-align: center;
+  font-style: italic;
+}
+
+#enfejarbot-estimator-hud .eb-estimator-reset-btn {
+  background: #1e1e1e;
+  color: #ccc;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 4px 10px;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+  align-self: center;
+}
+
+#enfejarbot-estimator-hud .eb-estimator-reset-btn:active {
+  filter: brightness(0.9);
+}

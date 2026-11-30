@@ -1,0 +1,29 @@
+{
+  "name": "Enfejar History Overlay",
+  "version": "3.0.1",
+  "description": "Read-only historical multiplier statistics. No bet or cashout actions.",
+  "manifest_version": 3,
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.nasabet.org/*",
+        "*://games.parsiga.co/*",
+        "*://*.betlahze.com/*",
+        "*://*.aliencdn.com/*"
+      ],
+      "js": [
+        "src/content/index.js"
+      ],
+      "css": [
+        "src/content/hud.css"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "icons": {
+    "16": "voxabot_16.png",
+    "48": "voxabot_48.png",
+    "128": "voxabot_128.png"
+  }
+}
